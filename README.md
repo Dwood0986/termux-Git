@@ -1,0 +1,3 @@
+# termux-Git
+Termux Github Token
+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
